@@ -1,0 +1,6 @@
+timestamp,user,result
+2025-01-15T09:00:00Z,alex,success
+2025-01-15T09:03:00Z,jordan,failure
+2025-01-15T09:04:00Z,jordan,failure
+2025-01-15T09:08:00Z,alex,failure
+2025-01-15T09:12:00Z,sam,success
